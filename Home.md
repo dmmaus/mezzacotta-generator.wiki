@@ -7,3 +7,4 @@ Welcome to the mezzacotta-generator wiki!
 * Astrology readings for star signs
 * Board games (in progress), computer games
 * Recipes (with ingredients and cooking steps)
+* Flaws, ideals, bonds for RPG characters.
