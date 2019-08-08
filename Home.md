@@ -9,3 +9,4 @@ Welcome to the mezzacotta-generator wiki!
 * Recipes (with ingredients and cooking steps).
 * Flaws, ideals, bonds for RPG characters.
 * Mythical beasts.
+* Superheroes, and a description of their backstory and superpowers.
