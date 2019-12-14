@@ -14,11 +14,15 @@ Welcome to the mezzacotta-generator wiki!
 
 ## Implemented ideas
 
-* [mezzacotta Café v2.0](http://www.mezzacotta.net/generate/dish/) - food menus
-* [mezzacotta Cinématique v2.0](http://www.mezzacotta.net/generate/movie/) - movie descriptions
-* [Fantastic artifacts](http://www.mezzacotta.net/generate/artifact/)
-* [Fantasy tavern names](http://www.mezzacotta.net/generate/tavern/)
-* [Village names and descriptions](http://www.mezzacotta.net/generate/village/)
-* [Fantasy insults](http://www.mezzacotta.net/generate/insult/)
-* [Board game descriptions](http://www.mezzacotta.net/generate/game/) (in progress)
-* [Facts about strange laws from around the world](http://www.mezzacotta.net/generate/law/).
+* [mezzacotta Café v2.0](https://www.mezzacotta.net/generate/dish/) - food menus
+* [mezzacotta Cinématique v2.0](https://www.mezzacotta.net/generate/movie/) - movie descriptions
+* [Fantastic artifacts](https://www.mezzacotta.net/generate/artifact/)
+* [Fantasy tavern names](https://www.mezzacotta.net/generate/tavern/)
+* [Village names and descriptions](https://www.mezzacotta.net/generate/village/)
+* [Fantasy insults](https://www.mezzacotta.net/generate/insult/)
+* [Board game descriptions](https://www.mezzacotta.net/generate/game/)
+* [Facts about strange laws from around the world](https://www.mezzacotta.net/generate/law/).
+* [Bird names](https://www.mezzacotta.net/generate/bird/)
+* [App ideas](https://www.mezzacotta.net/generate/app/)
+* [Breakfast cereals](https://www.mezzacotta.net/generate/cereal/)
+* [Band names](https://www.mezzacotta.net/generate/band/)
