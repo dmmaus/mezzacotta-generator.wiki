@@ -12,6 +12,7 @@ Welcome to the mezzacotta-generator wiki!
 * Superheroes, and a description of their backstory and superpowers. And also villains, and perhaps present the webpage as a hero team vs villain team.
 * Novel plot descriptions: Fantasy, Science fiction, etc.
 * Fake etymology generator - use word parts with dubious associations to "cognates"
+* Dickens novel character names
 
 ## Implemented ideas
 
