@@ -13,6 +13,8 @@ Welcome to the mezzacotta-generator wiki!
 * Novel plot descriptions: Fantasy, Science fiction, etc.
 * Fake etymology generator - use word parts with dubious associations to "cognates"
 * Dickens novel character names
+* Golf course names
+* Movie twists
 
 ## Implemented ideas
 
